@@ -1,0 +1,5 @@
+{
+  "name": "Central de Denúncias",
+  "description": "Gerencie e envie denúncias de forma eficiente. Inclui um editor de fotos para uso restrito.",
+  "requestFramePermissions": []
+}
