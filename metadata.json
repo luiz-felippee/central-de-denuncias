@@ -1,5 +1,5 @@
 {
-  "name": "Central de Denúncias",
-  "description": "Gerencie e envie denúncias de forma eficiente. Inclui um editor de fotos para uso restrito.",
+  "name": "EditeFotos",
+  "description": "Um poderoso editor de fotos com IA para transformar a iluminação e o horário de suas imagens, além de um gerador de imagens a partir de texto.",
   "requestFramePermissions": []
 }
